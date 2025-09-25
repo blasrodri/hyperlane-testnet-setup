@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/hyperlane-xyz/hyperlane-registry/v15.2.0/chains/schema.json
+
+bech32Prefix: celestia
+blockExplorers:
+  - apiUrl: https://apis.mintscan.io/v1/celestia
+    family: other
+    name: MintScan
+    url: https://www.mintscan.io/celestia
+blocks:
+  confirmations: 1
+  estimateBlockTime: 6
+  reorgPeriod: 1
+chainId: mocha-4
+displayName: Celestia Testnet
+domainId: 1297040200
+gasCurrencyCoinGeckoId: celestia
+gasPrice:
+  denom: utia
+  amount: "0.002"
+grpcUrls:
+  - http: https://grpc-mocha-4.celestia-mocha.com
+isTestnet: true
+name: celestiatestnet
+nativeToken:
+  decimals: 6
+  denom: utia
+  name: Tia
+  symbol: TIA
+protocol: cosmosnative
+restUrls:
+  - http: http://public-celestia-mocha4-consensus.numia.xyz:26657
+rpcUrls:
+  - http: http://public-celestia-mocha4-consensus.numia.xyz:26657
+slip44: 118
+technicalStack: other

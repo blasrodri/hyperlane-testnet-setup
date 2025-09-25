@@ -1,0 +1,11 @@
+# Hyperlane Warp Route Configuration for TIA Token Bridge
+celestiatestnet:
+  type: collateral
+  token: utia
+  
+edentestnet:
+  type: synthetic
+  name: Wrapped TIA
+  symbol: wTIA
+  decimals: 6
+  totalSupply: 0

@@ -1,0 +1,32 @@
+# Hyperlane Core Contract Configuration
+# Configuration for deploying mailbox, ISM, and gas paymaster contracts
+
+# Owner address - replace with your actual deployer address
+owner: "YOUR_DEPLOYER_ADDRESS"
+
+# Default Interchain Security Module configuration
+defaultIsm:
+  type: multisigIsm
+  validators:
+    - "0xc259e540167B7487A89b45343F4044d5951cf871"  # Your validator address
+  threshold: 1
+
+# Default hook configuration (Merkle tree for message proving)
+defaultHook:
+  type: merkleTreeHook
+
+# Required hook configuration (Protocol fee)
+requiredHook:
+  type: protocolFee
+  beneficiary: "YOUR_DEPLOYER_ADDRESS"  # Replace with your address
+  maxProtocolFee: "10000000000000000000000000000"
+  protocolFee: "0"
+
+# Interchain Gas Paymaster configuration
+interchainGasPaymaster:
+  type: interchainGasPaymaster
+  beneficiary: "YOUR_DEPLOYER_ADDRESS"  # Replace with your address
+
+# Proxy admin configuration
+proxyAdmin:
+  owner: "YOUR_DEPLOYER_ADDRESS"  # Replace with your address

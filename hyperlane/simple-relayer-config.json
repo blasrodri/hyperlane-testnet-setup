@@ -1,0 +1,7 @@
+{
+  "relayChains": "celestiatestnet,edentestnet",
+  "db": "/app/relayer-db",
+  "metrics": {
+    "port": 9090
+  }
+}

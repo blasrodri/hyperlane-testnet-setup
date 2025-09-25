@@ -1,0 +1,85 @@
+{
+    "db": "/app/relayer-db",
+    "chains": {
+        "celestiatestnet": {
+            "bech32Prefix": "celestia",
+            "blocks": {
+                "confirmations": 1,
+                "estimateBlockTime": 6,
+                "reorgPeriod": 1
+            },
+            "canonicalAsset": "utia",
+            "chainId": "mocha-4",
+            "contractAddressBytes": 32,
+            "displayName": "Celestia Testnet",
+            "domainId": 777004,
+            "gasPrice": {
+                "denom": "utia",
+                "amount": "0.002"
+            },
+            "isTestnet": true,
+            "name": "celestiatestnet",
+            "nativeToken": {
+                "decimals": 6,
+                "denom": "utia",
+                "name": "TIA",
+                "symbol": "TIA"
+            },
+            "protocol": "cosmosnative",
+            "restUrls": [
+                {
+                    "http": "https://public-celestia-mocha4-consensus.numia.xyz:26657"
+                }
+            ],
+            "rpcUrls": [
+                {
+                    "http": "https://public-celestia-mocha4-consensus.numia.xyz:26657"
+                }
+            ],
+            "grpcUrls": [
+                {
+                    "http": "public-celestia-mocha4-consensus.numia.xyz:9090"
+                }
+            ],
+            "signer": {
+                "type": "cosmosKey",
+                "key": "sorry common tide clean remind dragon eight desert vicious chimney tackle manual carry fire wood warrior later multiply sleep winter holiday hidden finger garlic",
+                "prefix": "celestia"
+            },
+            "mailbox": "0x68797065726c616e650000000000000000000000000000000000000000000000",
+            "slip44": 118,
+            "technicalStack": "other"
+        },
+        "edentestnet": {
+            "blocks": {
+                "confirmations": 1,
+                "estimateBlockTime": 3,
+                "reorgPeriod": 0
+            },
+            "chainId": 3735928814,
+            "displayName": "Eden Testnet",
+            "domainId": 770002,
+            "isTestnet": true,
+            "name": "edentestnet",
+            "nativeToken": {
+                "decimals": 18,
+                "name": "Eden",
+                "symbol": "EDEN"
+            },
+            "protocol": "ethereum",
+            "rpcUrls": [
+                {
+                    "http": "http://rpc-evreth-sequencer-edennet-1-testnet.binary.builders:8545/"
+                }
+            ],
+            "signer": {
+                "type": "hexKey",
+                "key": "0xd9ce878d8be4ec701b5c4922f8d38fcd849dae879bb2daad2b2781d097ee7cd1"
+            },
+            "mailbox": "0xe90F98ecdB6D9C855C088AdaB44A52b30671873b",
+            "technicalStack": "other"
+        }
+    },
+    "defaultRpcConsensusType": "fallback",
+    "relayChains": "celestiatestnet,edentestnet"
+}

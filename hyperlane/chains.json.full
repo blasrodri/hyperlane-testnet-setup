@@ -1,0 +1,48 @@
+{
+  "chains": {
+    "noble-testnet": {
+      "type": "cosmos",
+      "domain": ${NOBLE_DOMAIN},
+      "rpcUrls": ["${NOBLE_RPC}"],
+      "chainId": "${NOBLE_CHAIN_ID}"
+    },
+    "eden-testnet": {
+      "type": "cosmos",
+      "domain": ${EDEN_DOMAIN},
+      "rpcUrls": ["${EDEN_RPC}"],
+      "chainId": "${EDEN_CHAIN_ID}"
+    },
+    "xos-testnet": {
+      "type": "evm",
+      "domain": ${XOS_DOMAIN},
+      "rpcUrls": ["${XOS_RPC}"],
+      "chainId": ${XOS_CHAIN_ID}
+    },
+    "celestia-mocha-4": {
+      "type": "cosmos",
+      "domain": ${CELESTIA_DOMAIN},
+      "rpcUrls": [
+        "${CELESTIA_RPC_PRIMARY}",
+        "${CELESTIA_RPC_1}",
+        "${CELESTIA_RPC_2}",
+        "${CELESTIA_RPC_3}",
+        "${CELESTIA_RPC_4}",
+        "${CELESTIA_RPC_5}",
+        "${CELESTIA_RPC_6}",
+        "${CELESTIA_RPC_7}",
+        "${CELESTIA_RPC_8}",
+        "${CELESTIA_RPC_9}",
+        "${CELESTIA_RPC_10}",
+        "${CELESTIA_RPC_11}",
+        "${CELESTIA_RPC_12}",
+        "${CELESTIA_RPC_13}",
+        "${CELESTIA_RPC_14}",
+        "${CELESTIA_RPC_15}",
+        "${CELESTIA_RPC_16}"
+      ],
+      "chainId": "${CELESTIA_CHAIN_ID}",
+      "grpc": "${CELESTIA_GRPC_PRIMARY}"
+    }
+  }
+}
+

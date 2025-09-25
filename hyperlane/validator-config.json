@@ -1,0 +1,19 @@
+{
+  "chains": "/config/chains.json",
+  "validators": [
+    {
+      "originChainName": "celestia-mocha-4",
+      "checkpointSyncer": {
+        "type": "localStorage",
+        "path": "/tmp/checkpoints/celestia-mocha-4"
+      }
+    },
+    {
+      "originChainName": "eden-testnet",
+      "checkpointSyncer": {
+        "type": "localStorage",
+        "path": "/tmp/checkpoints/eden"
+      }
+    }
+  ]
+}

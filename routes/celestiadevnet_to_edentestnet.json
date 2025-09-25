@@ -1,0 +1,23 @@
+{
+  "name": "celestiadevnet_to_edentestnet",
+  "type": "synthetic",
+  "origin": "celestiadevnet",
+  "destination": "edentestnet",
+  "originDomain": 1095909698,
+  "destinationDomain": 2147483647,
+  "token": {
+    "origin": {
+      "standard": "native",
+      "denom": "utia",
+      "mailbox": "0x68797065726c616e650000000000000000000000000000000000000000000000"
+    },
+    "destination": {
+      "name": "TIA.edn",
+      "symbol": "TIA",
+      "decimals": 6
+    }
+  },
+  "security": {
+    "ism": "noop"
+  }
+}

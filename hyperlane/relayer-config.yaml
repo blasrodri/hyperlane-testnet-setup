@@ -1,0 +1,35 @@
+# Hyperlane Relayer Configuration
+db: /app/relayer-db
+
+chains:
+  celestiatestnet:
+    connection:
+      url: https://public-celestia-mocha4-consensus.numia.xyz:26657
+      type: http
+    chain:
+      name: celestiatestnet
+      domain: 777004
+      addressLength: 32
+      bech32Prefix: celestia
+    signer:
+      key: "sorry common tide clean remind dragon eight desert vicious chimney tackle manual carry fire wood warrior later multiply sleep winter holiday hidden finger garlic"
+
+  edentestnet:
+    connection:
+      url: http://rpc-evreth-sequencer-edennet-1-testnet.binary.builders:8545/
+      type: http
+    chain:
+      name: edentestnet
+      domain: 770002
+      addressLength: 20
+    signer:
+      key: "0xd9ce878d8be4ec701b5c4922f8d38fcd849dae879bb2daad2b2781d097ee7cd1"
+
+# Metrics configuration
+metrics:
+  port: 9090
+
+# Relay configuration
+relayChains:
+  - celestiatestnet
+  - edentestnet

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/hyperlane-xyz/hyperlane-registry/v15.2.0/chains/schema.json
+
+chainId: 3735928814
+displayName: Eden Testnet
+domainId: 770002
+isTestnet: true
+name: edentestnet
+nativeToken:
+  decimals: 18
+  name: Eden
+  symbol: EDEN
+protocol: ethereum
+rpcUrls:
+  - http: http://rpc-evreth-sequencer-edennet-1-testnet.binary.builders:8545/
+technicalStack: other

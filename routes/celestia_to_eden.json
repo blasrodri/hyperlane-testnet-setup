@@ -1,0 +1,26 @@
+{
+  "name": "celestia_to_eden",
+  "type": "synthetic",
+  "origin": "celestia-mocha-4",
+  "destination": "eden-testnet",
+  "originDomain": 1297040200,
+  "destinationDomain": 770002,
+  "token": {
+    "origin": {
+      "standard": "native",
+      "denom": "utia",
+      "mailbox": "0x68797065726c616e650000000000000000000000000000000000000000000000"
+    },
+    "destination": {
+      "name": "TIA.edn",
+      "symbol": "TIA",
+      "decimals": 6
+    }
+  },
+  "security": {
+    "ism": "multisig",
+    "validators": ["0xc259e540167B7487A89b45343F4044d5951cf871"],
+    "threshold": 1
+  }
+}
+

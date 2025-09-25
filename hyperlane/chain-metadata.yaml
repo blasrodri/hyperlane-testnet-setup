@@ -1,0 +1,48 @@
+# Hyperlane Chain Metadata for Celestia-Eden Bridge Setup
+
+chains:
+  celestia-mocha-4:
+    name: celestia-mocha-4
+    chainId: celestia-mocha-4
+    domainId: 1297040200
+    protocol: cosmosnative
+    displayName: "Celestia Mocha-4 Testnet"
+    nativeToken:
+      name: "Tia"
+      symbol: "TIA" 
+      decimals: 6
+      denom: "utia"
+    rpcUrls:
+      - http: "https://rpc-mocha-4.celestia-mocha.com"
+    grpcUrls:
+      - http: "https://grpc-mocha-4.celestia-mocha.com"
+    bech32Prefix: celestia
+    gasPrice:
+      denom: "utia"
+      amount: "0.002"
+    blocks:
+      confirmations: 1
+      estimateBlockTime: 6
+      reorgPeriod: 1
+    isTestnet: true
+    slip44: 118
+    technicalStack: cosmos
+
+  eden-testnet:
+    name: eden-testnet
+    chainId: 3735928814
+    domainId: 770002
+    protocol: ethereum
+    displayName: "Eden Testnet"
+    nativeToken:
+      name: "Eden"
+      symbol: "EDEN"
+      decimals: 18
+    rpcUrls:
+      - http: "http://rpc-evreth-sequencer-edennet-1-testnet.binary.builders:8545/"
+    blocks:
+      confirmations: 1
+      estimateBlockTime: 12
+      reorgPeriod: 1
+    isTestnet: true
+    technicalStack: other

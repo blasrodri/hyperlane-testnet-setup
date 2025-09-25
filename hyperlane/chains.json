@@ -1,0 +1,22 @@
+{
+  "chains": {
+    "celestia-mocha-4": {
+      "type": "cosmos",
+      "domain": 1297040200,
+      "rpcUrls": [
+        "https://rpc-mocha-4.celestia-mocha.com"
+      ],
+      "chainId": "celestia-mocha-4",
+      "grpc": "https://grpc-mocha-4.celestia-mocha.com",
+      "mailbox": "0x68797065726c616e650000000000000000000000000000000000000000000000"
+    },
+    "eden-testnet": {
+      "type": "evm",
+      "domain": 770002,
+      "rpcUrls": [
+        "http://rpc-evreth-sequencer-edennet-1-testnet.binary.builders:8545/"
+      ],
+      "chainId": 3735928814
+    }
+  }
+}

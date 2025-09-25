@@ -1,0 +1,28 @@
+tokens:
+  - addressOrDenom: "utia"
+    chainName: celestiatestnet
+    decimals: 6
+    name: TIA
+    standard: CosmosNative
+    symbol: TIA
+  - addressOrDenom: "0xa542A7DD8BAE55f35614224eCF9E287c73656F00"
+    chainName: edentestnet
+    decimals: 6
+    name: Wrapped TIA
+    standard: EvmHypSynthetic
+    symbol: wTIA
+
+# Override RPC URLs and keys
+chains:
+  celestiatestnet:
+    rpcUrls:
+      - http: "http://full.consensus.mocha-4.celestia-mocha.com:26657"
+    signer:
+      type: "local"
+      key: "0x6e30efb1d3ebd30d1ba08c8d5fc9b190e08394009dc1dd787a69e60c33288a8c"
+  edentestnet:
+    rpcUrls:
+      - http: "http://rpc-evreth-sequencer-edennet-1-testnet.binary.builders:8545/"
+    signer:
+      type: "local" 
+      key: "0xd9ce878d8be4ec701b5c4922f8d38fcd849dae879bb2daad2b2781d097ee7cd1"

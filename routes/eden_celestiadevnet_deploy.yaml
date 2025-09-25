@@ -1,0 +1,15 @@
+edentestnet:
+  decimals: 18
+  name: EDEN
+  owner: "0xc259e540167B7487A89b45343F4044d5951cf871"
+  proxyAdmin:
+    owner: "0xc259e540167B7487A89b45343F4044d5951cf871"
+  symbol: EDEN
+  type: collateral
+celestiadevnet:
+  decimals: 18
+  name: EDEN
+  owner: celestia1lg0e9n4pt29lpq2k4ptue4ckw09dx0aujlpe4j
+  symbol: EDEN
+  token: EDEN
+  type: collateral

@@ -1,0 +1,13 @@
+tokens:
+  - addressOrDenom: "utia"
+    chainName: celestiatestnet
+    decimals: 6
+    name: TIA
+    standard: CosmosNative
+    symbol: TIA
+  - addressOrDenom: "0xa542A7DD8BAE55f35614224eCF9E287c73656F00"
+    chainName: edentestnet
+    decimals: 6
+    name: Wrapped TIA
+    standard: EvmHypSynthetic
+    symbol: wTIA

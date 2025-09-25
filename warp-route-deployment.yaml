@@ -1,0 +1,21 @@
+celestiadevnet:
+  mailbox: "0x68797065726c616e650000000000000000000000000000000000000000000000"
+  owner: "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"  # Replace with your deployer address
+  name: "Celestia"
+  symbol: "TIA"
+  decimals: 6
+  totalSupply: 0
+  type: "native"
+  remoteRouters:
+    "2147483647": "0x0000000000000000000000000000000000000000"  # Will be updated after edentestnet deployment
+
+edentestnet:
+  mailbox: "0xBdEfA74aCf073Fc5c8961d76d5DdA87B1Be2C1b0"
+  owner: "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"  # Replace with your deployer address
+  name: "Celestia on Eden"
+  symbol: "TIA"
+  decimals: 6
+  totalSupply: 0
+  type: "synthetic"
+  remoteRouters:
+    "1095909698": "0x0000000000000000000000000000000000000000"  # Will be updated after celestiadevnet deployment
