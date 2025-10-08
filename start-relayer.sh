@@ -20,6 +20,6 @@ echo "🚀 Starting Hyperlane relayer for Celestia ↔ Eden bridge..."
 # Start relayer with only local registry
 hyperlane relayer \
   --registry ./hyperlane/registry \
-  --chains celestiatestnet,edentestnet \
+  --chains celestiadevnet,edentestnet \
   --verbosity debug
 

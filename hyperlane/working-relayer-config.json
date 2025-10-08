@@ -1,6 +1,6 @@
 {
     "chains": {
-        "celestiatestnet": {
+        "celestiadevnet": {
             "bech32Prefix": "celestia",
             "blocks": {
                 "confirmations": 1,
@@ -8,36 +8,39 @@
                 "reorgPeriod": 1
             },
             "canonicalAsset": "utia",
-            "chainId": "mocha-4",
+            "chainId": "arabica-11",
             "contractAddressBytes": 32,
-            "displayName": "Celestia Testnet",
-            "domainId": 1297040200,
+            "deployer": {
+                "name": "Abacus Works",
+                "url": "https://www.hyperlane.xyz"
+            },
+            "displayName": "Celestia Arabica Devnet",
+            "domainId": 1095909698,
             "gasPrice": {
                 "denom": "utia",
-                "amount": "0.002"
+                "amount": "0.1"
+            },
+            "index": {
+                "from": 8433007,
+                "chunk": 10
             },
             "isTestnet": true,
-            "name": "celestiatestnet",
+            "name": "celestiadevnet",
             "nativeToken": {
                 "decimals": 6,
                 "denom": "utia",
-                "name": "TIA",
+                "name": "Celestia",
                 "symbol": "TIA"
             },
             "protocol": "cosmosnative",
             "restUrls": [
                 {
-                    "http": "http://celestia-mocha-archive-rpc.mzonder.com:26657"
+                    "http": "https://api.celestia-arabica-11.com"
                 }
             ],
             "rpcUrls": [
                 {
-                    "http": "http://celestia-mocha-archive-rpc.mzonder.com:26657"
-                }
-            ],
-            "grpcUrls": [
-                {
-                    "http": "http://celestia-mocha-archive-rpc.mzonder.com:9090"
+                    "http": "https://rpc.celestia-arabica-11.com"
                 }
             ],
             "signer": {
@@ -45,17 +48,20 @@
                 "key": "0x6e30efb1d3ebd30d1ba08c8d5fc9b190e08394009dc1dd787a69e60c33288a8c",
                 "prefix": "celestia"
             },
+            "mailbox": "0x68797065726c616e650000000000000000000000000000000000000000000000",
+            "merkleTreeHook": "0x726f757465725f706f73745f6469737061746368000000030000000000000001",
+            "validatorAnnounce": "0x68797065726c616e650000000000000000000000000000000000000000000000",
+            "interchainGasPaymaster": "0x726f757465725f706f73745f6469737061746368000000000000000000000000",
             "slip44": 118,
             "technicalStack": "other",
-            "index": {
-                "from": 7995170,
-                "chunk": 100
+            "transactionOverrides": {
+                "gasPrice": "0.0"
             },
-            "mailbox": "0x68797065726c616e650000000000000000000000000000000000000000000000",
-            "interchainGasPaymaster": "0x726f757465725f706f73745f6469737061746368000000040000000000000001",
-            "interchainSecurityModule": "0x726f757465725f69736d00000000000000000000000000010000000000000000",
-            "merkleTreeHook": "0x726f757465725f706f73745f6469737061746368000000030000000000000000",
-            "validatorAnnounce": "0x68797065726c616e650000000000000000000000000000000000000000000000"
+            "grpcUrls": [
+                {
+                    "http": "https://grpc.celestia-arabica-11.com:443"
+                }
+            ]
         },
         "edentestnet": {
             "blocks": {
@@ -65,7 +71,7 @@
             },
             "chainId": 3735928814,
             "displayName": "Eden Testnet",
-            "domainId": 770002,
+            "domainId": 2147483647,
             "isTestnet": true,
             "name": "edentestnet",
             "nativeToken": {
@@ -76,34 +82,29 @@
             "protocol": "ethereum",
             "rpcUrls": [
                 {
-                    "http": "http://rpc-evreth-sequencer-edennet-1-testnet.binary.builders:8545/"
+                    "http": "https://ev-reth-eden-testnet.binarybuilders.services:8545"
                 }
             ],
             "signer": {
                 "type": "hexKey",
                 "key": "0xd9ce878d8be4ec701b5c4922f8d38fcd849dae879bb2daad2b2781d097ee7cd1"
             },
-            "technicalStack": "other",
-            "index": {
-                "from": 344069,
-                "chunk": 100
-            },
-            "mailbox": "0xe90F98ecdB6D9C855C088AdaB44A52b30671873b",
-            "interchainGasPaymaster": "0x5C4B5A6594710f5435f3Cf9bd21EBd1062b75360",
-            "domainRoutingIsm": "0x615861534Bd2e48bDc66162741a8aA003eC14477",
-            "interchainAccountRouter": "0x5dfCBEE965850899e3c51bc51Dadf0080090F9Fc",
-            "merkleTreeHook": "0x5C4B5A6594710f5435f3Cf9bd21EBd1062b75360",
-            "proxyAdmin": "0x704e7Afc51FE103F16D0d25f67A894Df71941Bcb",
-            "staticAggregationHookFactory": "0xa8AcD84fCDC0e496f3d8EcF12876622b1D459297",
-            "staticAggregationIsmFactory": "0xf34019a51d4CB7A31Af7ac8C863e232595f5F13a",
-            "staticMerkleRootMultisigIsmFactory": "0x532dC803cCeD79f2ADeF803Aa15c9b49780F2322",
-            "staticMerkleRootWeightedMultisigIsmFactory": "0xED3228522B8052c7FC832FA1C238E0b141151f2A",
-            "staticMessageIdMultisigIsmFactory": "0x66548827f04AF413D6dB83F3620A0109B5Cb1e2c",
-            "staticMessageIdWeightedMultisigIsmFactory": "0x92277A165f67E461Cc2E933FDdc634349B7397cB",
-            "testRecipient": "0xa73728f00687559AD38ACd58573EC4B1f9d78a78",
-            "validatorAnnounce": "0x02C885FFb8b59992D35Ae88b9Cb897d3e61c471e"
+            "staticMerkleRootMultisigIsmFactory": "0x032e1B988eB5Ac8F0C8617E09de92a664cABf37D",
+            "staticMessageIdMultisigIsmFactory": "0x9246F10f27e411c04838F6b9773aaa76de51b222",
+            "staticAggregationIsmFactory": "0x6efCA431456332594EcC880e2a7A3cb16c8baBE4",
+            "staticAggregationHookFactory": "0x83B89bf59d8A762948b5bd19237FDAa2Ca3fc4C8",
+            "domainRoutingIsmFactory": "0x8ccBa74d0010B76F3E9507bb3A86cC394F96815d",
+            "staticMerkleRootWeightedMultisigIsmFactory": "0xF3818b6218dB6A2FFf438646998e96D51C44908E",
+            "staticMessageIdWeightedMultisigIsmFactory": "0x26d1928BC414ac875Ef67bDcb57dd134202bDcc6",
+            "proxyAdmin": "0xA622183EF8a9076334808838227B3AF364Cc769C",
+            "mailbox": "0xBdEfA74aCf073Fc5c8961d76d5DdA87B1Be2C1b0",
+            "interchainAccountRouter": "0xaC4e25784671BB372fbD733CC86743fb5f67ca7F",
+            "validatorAnnounce": "0x43FF9af89550E0769FEe42026D42C12178390361",
+            "testRecipient": "0x054720DB9239FB966407CaBef832A0753463E5b3",
+            "merkleTreeHook": "0x22379102569dc3fBeA23Dc34e27F52a76c60F034",
+            "interchainGasPaymaster": "0x0000000000000000000000000000000000000000"
         }
     },
     "defaultRpcConsensusType": "fallback",
-    "relayChains": "celestiatestnet,edentestnet"
+    "relayChains": "edentestnet,celestiadevnet"
 }
